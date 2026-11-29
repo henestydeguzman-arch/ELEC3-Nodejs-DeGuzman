@@ -1,0 +1,12 @@
+{
+  "name": "n4-server",
+  "version": "1.0.0",
+  "description": "This is n4-Server Activity",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Henesty De Guzman",
+  "license": "ISC"
+}

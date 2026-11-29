@@ -1,0 +1,12 @@
+{
+  "name": "n5-api",
+  "version": "1.0.0",
+  "description": "This is N5-activity Code",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Henesty G. De Guzman",
+  "license": "ISC"
+}
